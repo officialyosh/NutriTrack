@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "LIFE LEVEL",
+    "slug": "life-level",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "lifelevel",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#07080C",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.lifelevel.rpg",
+      "infoPlist": {
+        "NSHealthShareUsageDescription": "LIFE LEVEL liest Schritte und Schlaf, um Quests automatisch abzuschließen (geplant).",
+        "NSHealthUpdateUsageDescription": "LIFE LEVEL kann Trainings in Apple Health speichern (geplant)."
+      }
+    },
+    "android": { "package": "app.lifelevel.rpg" },
+    "web": { "bundler": "metro", "output": "single" },
+    "plugins": ["expo-router", "expo-status-bar", "expo-sharing", "expo-notifications"],
+    "experiments": { "typedRoutes": false }
+  }
+}
